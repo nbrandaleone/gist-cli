@@ -1,10 +1,10 @@
 use ratatui::style::{Color, Modifier, Style};
 
-pub const ACCENT: Color = Color::Indexed(212);
-pub const SUBTLE: Color = Color::Indexed(241);
+pub const ACCENT: Color = Color::Indexed(32);
+pub const SUBTLE: Color = Color::Indexed(245);
 pub const DANGER: Color = Color::Indexed(196);
 pub const GOOD: Color = Color::Indexed(42);
-pub const HEADER_FG: Color = Color::Indexed(230);
+pub const HEADER_FG: Color = Color::Indexed(231);
 
 pub fn title_style() -> Style {
     Style::default()

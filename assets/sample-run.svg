@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="456" viewBox="0 0 840 456">
+  <defs>
+    <style>
+      .mono {
+        font-family: "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Monaco, Consolas, "Courier New", monospace;
+        font-size: 14px;
+      }
+      .title-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+        fill: #9aa0a6;
+      }
+      .bold { font-weight: 700; }
+      .header-bg { fill: #0087d7; }
+      .header-fg { fill: #ffffff; }
+      .accent { fill: #0087d7; }
+      .subtle { fill: #8a8a8a; }
+      .good { fill: #00d787; }
+      .fg { fill: #e6edf3; }
+    </style>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="20" y="16" width="800" height="414" rx="12" ry="12" fill="#0d1117" stroke="#30363d" stroke-width="1" filter="url(#shadow)"/>
+
+  <!-- Title Bar -->
+  <path d="M20 28 a12 12 0 0 1 12 -12 h776 a12 12 0 0 1 12 12 v26 h-800 z" fill="#161b22"/>
+  <line x1="20" y1="54" x2="820" y2="54" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="42" cy="35" r="6" fill="#ff5f56"/>
+  <circle cx="62" cy="35" r="6" fill="#ffbd2e"/>
+  <circle cx="82" cy="35" r="6" fill="#27c93f"/>
+
+  <!-- Window Title -->
+  <text x="420" y="39" text-anchor="middle" class="title-text">gist-cli-rs — cargo run --release</text>
+
+  <!-- Header Bar: Your Gists -->
+  <rect x="38" y="68" width="98" height="22" rx="2" class="header-bg"/>
+  <text x="87" y="84" text-anchor="middle" class="mono bold header-fg">Your Gists</text>
+
+  <!-- Item 1 (Selected) -->
+  <text x="38" y="118" class="mono bold accent" xml:space="preserve">▸ Rust HTTP client retry helper  ·  public</text>
+  <text x="55" y="138" class="mono subtle" xml:space="preserve">retry.rs  ·  updated 2026-12-28 16:42</text>
+
+  <!-- Item 2 -->
+  <text x="55" y="172" class="mono bold fg" xml:space="preserve">Git aliases for daily workflow  ·  public</text>
+  <text x="55" y="192" class="mono subtle" xml:space="preserve">.gitconfig-aliases  ·  updated 2026-12-24 09:15</text>
+
+  <!-- Item 3 -->
+  <text x="55" y="226" class="mono bold fg" xml:space="preserve">Docker Compose Postgres dev setup  ·  secret</text>
+  <text x="55" y="246" class="mono subtle" xml:space="preserve">docker-compose.yml  ·  updated 2026-12-19 14:03</text>
+
+  <!-- Item 4 -->
+  <text x="55" y="280" class="mono bold fg" xml:space="preserve">Quick jq cheat sheet  ·  public</text>
+  <text x="55" y="300" class="mono subtle" xml:space="preserve">jq-notes.md, examples.sh  ·  updated 2026-12-11 11:28</text>
+
+  <!-- Item 5 -->
+  <text x="55" y="334" class="mono bold fg" xml:space="preserve">Log rotation script  ·  secret</text>
+  <text x="55" y="354" class="mono subtle" xml:space="preserve">rotate_logs.sh  ·  updated 2026-12-03 18:50</text>
+
+  <!-- Footer Status & Help -->
+  <text x="38" y="388" class="mono good">Loaded 5 gists</text>
+  <text x="38" y="408" class="mono subtle">n: new gist · enter: view · r: refresh · /: search · q: quit</text>
+</svg>

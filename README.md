@@ -1,3 +1,5 @@
+![gist-cli-rs sample run](assets/sample-run.svg)
+
 # gist-cli-rs
 
 A Terminal User Interface (TUI) for browsing, searching, and creating your
